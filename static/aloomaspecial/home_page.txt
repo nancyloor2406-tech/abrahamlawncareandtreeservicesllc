@@ -1,0 +1,49 @@
+    <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 20px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:large;">1. Do you really offer tree services in all 50 states?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes! Through our network of certified local teams and mobile units, Abraham Lawn Care and Tree Services provides consistent, high-quality tree service near me across the entire United States—including rural and suburban areas often overlooked by national chains.</p>
+                <h4 class="template4 palooma" style="font-size:large;">2. How quickly can you respond to emergency tree situations?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We prioritize storm damage, fallen trees, and hazardous limbs. In most major metro areas, we can dispatch a crew within 24–48 hours. Contact us immediately for urgent tree cutting service near me or safety concerns.</p>
+                <h4 class="template4 palooma" style="font-size:large;">3. Are your arborists licensed and insured?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Absolutely. All our technicians are ISA-certified or working toward certification, fully insured, and trained in OSHA-compliant safety protocols. Your property and peace of mind are protected.</p>
+                <h4 class="template4 palooma" style="font-size:large;">4. What’s included in your tree trimming service?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Our tree trimming and pruning services include selective branch removal for structure, health, and clearance; full debris cleanup; and a post-service inspection. We never top trees or use harmful practices—we follow ANSI A300 standards for ethical, effective tree service pruning.</p>
+                <h4 class="template4 palooma" style="font-size:large;">5. Do you handle fruit tree care like apple and fig trees?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes! We specialize in apple tree care, fig tree trimming, and other fruit tree trimming needs, using season-specific techniques to enhance yield, prevent disease, and extend tree life. Our experts know how to prune without sacrificing next season’s harvest.</p>
+                <h4 class="template4 palooma" style="font-size:large;">6. What makes your service different from local tree trimmers?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We combine national resources with local expertise: consistent pricing, background-checked crews, guaranteed cleanup, and access to advanced equipment—plus the reliability of a trusted brand serving thousands of customers nationwide seeking best tree trimmers near me.</p>
+                <div class="callalooma mx-auto"><a href="tel:833-435-4424">Click Here To Call Us (833) 435-4424</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+    
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">States In USA</h2>
+        <div class="row">
+            aloomaidallfotter
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Most popular cities we serve</h2>
+        <div class="row">
+            aloomaidallfottecity
+        </div>
+        </section>
+    </div>

@@ -1,0 +1,50 @@
+    <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 20px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:large;">1. Do you handle trees close to power lines?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes. For limbs within 10 feet of utility lines, we follow OSHA and local utility guidelines. In many cases, we coordinate directly with providers to ensure safe, compliant tree trimming near me without service interruptions.</p>
+                <h4 class="template4 palooma" style="font-size:large;">2. How deep do you grind stumps during root removal?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Standard grinding goes 8–12 inches below grade, which prevents regrowth for most species. For complete tree and root removal, we can excavate deeper upon request—ideal before laying sod or installing hardscapes.</p>
+                <h4 class="template4 palooma" style="font-size:large;">3. How soon can you schedule service?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Most non-emergency jobs are booked within 3–7 days. Storm damage or hazardous situations often qualify for same-day or next-day response.</p>
+                <h4 class="template4 palooma" style="font-size:large;">4. Are you insured for tree work?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Absolutely. We carry full liability and workers’ compensation insurance—protecting you from risk.</p>
+                <h4 class="template4 palooma" style="font-size:large;">5. How quickly can you start work in #State?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Most jobs begin within 3–5 days. Emergency situations (e.g., fallen trees, immediate hazards) are often addressed the same day or next morning across #State.</p>
+                <h4 class="template4 palooma" style="font-size:large;">6. Do you offer free estimates?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes—every quote is free, detailed, and obligation-free. We’ll never pressure you into unnecessary work.</p>
+                <div class="callalooma mx-auto"><a href="tel:833-435-4424">Click Here To Call Us (833) 435-4424</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+    
+    <br><br><br><br>
+    <div class="containeralooma">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">#State Insights: Population,<br> Zip Codes, Influence, and Service Areas</h2>
+        <p>aloomaidcontentscity</p>
+        <p style="color:black;">Zip Codes in #State that we also serve: <i>aloomaidzip</i></p>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Cities Close To #State That We Also Serve</h2>
+        <div class="row">
+            aloomaidcitycloseto
+        </div>
+        <br><br>
+        aloomaidembeddedmap
+        </section>
+    </div>
